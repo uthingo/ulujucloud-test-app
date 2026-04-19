@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>UluCloud Test App</title>
+  <style>
+    body { font-family: Arial; text-align: center; padding: 50px; background: #f0f0f0; }
+    h1 { color: #333; }
+    .status { background: #4CAF50; color: white; padding: 20px; border-radius: 5px; }
+  </style>
+</head>
+<body>
+  <h1>🚀 UluCloud Test App</h1>
+  <div class="status">
+    <p>✅ Successfully deployed via GitHub webhook!</p>
+    <p>Deployed at: <strong id="time"></strong></p>
+  </div>
+  <script>
+    document.getElementById('time').textContent = new Date().toLocaleString();
+  </script>
+</body>
+</html>
